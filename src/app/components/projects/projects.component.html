@@ -72,7 +72,7 @@
 
         <!-- Actions -->
         <div class="project-actions">
-          <a
+          <a *ngIf="project.githubUrl !== '#'"
             [href]="project.githubUrl"
             target="_blank"
             rel="noopener noreferrer"

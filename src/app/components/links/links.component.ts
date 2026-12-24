@@ -20,9 +20,8 @@ export class LinksComponent implements OnInit {
 
   private descriptions: Record<string, { description: string; color: string; stats?: string }> = {
     'GitHub': {
-      description: 'Browse source code, open-source contributions, and project repositories.',
-      color: '#6e40c9',
-      stats: '20+ repositories'
+      description: 'Browse my source code and project repositories.',
+      color: '#6e40c9'
     },
     'LinkedIn': {
       description: 'Connect professionally, view work history, endorsements, and recommendations.',
